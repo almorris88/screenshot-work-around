@@ -118,3 +118,4 @@ mesh but outside the 4x4.
 
 - Which node is the main git workstation? Start on vivo, then decide.
 - Which node runs `claude remote-control` for cloud sessions? One node per session. fwo and fw16 lead because they stay on.
+- Where should the vault live after the git changes? Decide before moving anything. The choice to make first: does the vault sync by Syncthing only, by git only, or does one node hold a git copy while Syncthing carries the rest? Do not let Syncthing sync a folder's `.git` directory between nodes; two nodes writing to it can corrupt the history.
