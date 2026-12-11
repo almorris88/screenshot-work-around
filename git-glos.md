@@ -99,7 +99,22 @@ Membership and function are separate questions here too. Every 4x4 node can
 have git; not every node needs a clone of every repo. Decide per repo which
 nodes carry it.
 
+## The mesh, as it bears on git
+
+| Node | What it is | Git role (proposed) |
+|---|---|---|
+| **fwo** | Framework laptop, always on | Best candidate to run `claude remote-control`, since a cloud session can only reach a box that is awake |
+| **fw16** | Framework laptop, the server | Second candidate for the same job; holds clones of repos that services depend on |
+| **vivo** | Current travel laptop | Where git gets learned first; day-to-day clone, pull, commit, push |
+| **zen** | Older wide-screen laptop | Clone only if a repo is needed there |
+| **nuc** | The original Fedora box | Clone only if a repo is needed there |
+| **opp3** | Large OnePlus pad (Android) | No git needed; reads results through the GitHub site or app, or through Syncthing |
+| **opp88**, **opp882** | Smaller OnePlus pads (Android) | Same as opp3 |
+
+The 4x4 is the Fedora subset: nuc, fwo, fw16, zen, vivo. The pads are in the
+mesh but outside the 4x4.
+
 ## Open questions
 
 - Which node is the main git workstation? Start on vivo, then decide.
-- Which node runs `claude remote-control` for cloud sessions? It has to be one node per session.
+- Which node runs `claude remote-control` for cloud sessions? One node per session. fwo and fw16 lead because they stay on.
