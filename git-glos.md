@@ -30,6 +30,8 @@ It works the other way too.
 | **main** | The default branch, the "official" version |
 | **remote** / **origin** | The copy on GitHub. `origin` is git's default name for it |
 | **merge** | Combine one branch's changes into another |
+| **fast-forward** | The simplest merge. The target branch has no new commits of its own, so git just slides its label forward to the other branch's latest commit. No merge commit is made |
+| **merge commit** | The extra commit git creates when both branches have new work, joining the two lines of history |
 | **conflict** | Two edits touched the same lines. Git stops and asks a human to choose |
 | **PR** (pull request) | A GitHub page that proposes merging a branch into main, for review |
 | **HEAD** | Git's "you are here": the commit you're currently on |
